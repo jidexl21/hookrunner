@@ -1,0 +1,20 @@
+{
+  "name": "hookrunner",
+  "version": "1.0.0",
+  "description": "Execute Webhook calls",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jidexl21/hookrunner.git"
+  },
+  "author": "jidexl21",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/jidexl21/hookrunner/issues"
+  },
+  "homepage": "https://github.com/jidexl21/hookrunner#readme"
+}
